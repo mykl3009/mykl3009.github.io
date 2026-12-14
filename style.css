@@ -67,11 +67,12 @@ body {
 }
 
 .profile-photo {
-  width: 100%; 
-  height: auto;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
   border-radius: 4px;
   display: block;
-  margin-bottom: 2rem 0;
+  margin-bottom: 1.75rem;
 }
 
 .role {
