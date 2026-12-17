@@ -213,6 +213,8 @@ a {
   border-bottom: 1px solid var(--border);
   color: var(--muted);
   font-size: 0.875rem;
+  line-height: 1.5;
+  margin-top: 3rem; /* roughly 2 lines of space from the window top */
   padding: 0.5rem 1rem;
   text-align: center;
 }
