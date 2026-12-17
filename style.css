@@ -207,3 +207,25 @@ a {
     max-width: 240px;
   }
 }
+/* Temporary Work-in-Progress Styles (safe to remove later) */
+.wip-banner {
+  background-color: #f4f6f8;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
+  text-align: center;
+}
+
+.wip-badge {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.15rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #57606a;
+  background-color: #eef2f6;
+  border: 1px solid #d0d7de;
+  border-radius: 999px;
+  vertical-align: middle;
+}
