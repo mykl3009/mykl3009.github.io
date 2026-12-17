@@ -209,7 +209,7 @@ a {
 }
 /* Temporary Work-in-Progress Styles (safe to remove later) */
 .wip-banner {
-  background-color: #f4f6f8;
+  background-color: #f2f5ea; /* soft warm academic green background */
   border-bottom: 1px solid var(--border);
   color: var(--muted);
   font-size: 0.875rem;
